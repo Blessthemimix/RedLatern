@@ -1,0 +1,21 @@
+# Local setup notes and Firestore rules with the staff UID
+/README.md
+/firestore.rules
+
+# Local environment and admin credentials
+.env
+.env.*
+!.env.example
+serviceAccount*.json
+*-firebase-adminsdk-*.json
+*.pem
+*.key
+
+# Development tools and caches
+node_modules/
+.firebase/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
